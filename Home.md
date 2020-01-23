@@ -6,7 +6,7 @@
 ## :rocket: Quick start 
 Let's create a new project! Follow [this link](https://github.com/infinum/eightshift-boilerplate/wiki) to see how it is done.
 
-Navigate to your WordPress theme/plugin folder and run the following command:
+Navigate to your WordPress plugin folder and run the following command:
 
 ```
 npx create-wp-project plugin
